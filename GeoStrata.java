@@ -36,7 +36,7 @@ import Reika.DragonAPI.ASM.DependentMethodStripper.ModDependent;
 import Reika.DragonAPI.Auxiliary.VillageTradeHandler;
 import Reika.DragonAPI.Auxiliary.WorldGenInterceptionRegistry;
 import Reika.DragonAPI.Auxiliary.WorldGenInterceptionRegistry.InterceptionException;
-import Reika.DragonAPI.Auxiliary.Trackers.CommandableUpdateChecker;
+import Reika.DragonAPI.Auxiliary.Trackers.VersionComparisonSystem;
 import Reika.DragonAPI.Auxiliary.Trackers.DonatorController;
 import Reika.DragonAPI.Auxiliary.Trackers.RetroGenController;
 import Reika.DragonAPI.Auxiliary.Trackers.VanillaIntegrityTracker;
@@ -492,7 +492,7 @@ public class GeoStrata extends DragonAPIMod {
 
 	@Override
 	public String getUpdateCheckURL() {
-		return CommandableUpdateChecker.reikaURL;
+		return VersionComparisonSystem.reikaURL;
 	}
 
 	@Override

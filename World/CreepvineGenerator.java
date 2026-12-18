@@ -40,7 +40,6 @@ public class CreepvineGenerator implements RetroactiveGenerator {
 
 	@Override
 	public void generate(Random random, int chunkX, int chunkZ, World world, IChunkProvider chunkGenerator, IChunkProvider chunkProvider) {
-
 		chunkX *= 16;
 		chunkZ *= 16;
 

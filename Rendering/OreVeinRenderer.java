@@ -173,22 +173,22 @@ public class OreVeinRenderer extends BaseBlockRenderer {
 					continue;
 				switch(dir) {
 					case DOWN:
-						ReikaRenderHelper.renderBlockSubCube(x, y, z, i, inset*16-h, k, 2, h, 2, Tessellator.instance, rb, b2, 0);
+						ReikaRenderHelper.renderBlockSubCube(x, y, z, i, inset*16-h, k, 2, h, 2, rb, b2, 0);
 						break;
 					case UP:
-						ReikaRenderHelper.renderBlockSubCube(x, y, z, i, 16-inset*16, k, 2, h, 2, Tessellator.instance, rb, b2, 0);
+						ReikaRenderHelper.renderBlockSubCube(x, y, z, i, 16-inset*16, k, 2, h, 2, rb, b2, 0);
 						break;
 					case WEST:
-						ReikaRenderHelper.renderBlockSubCube(x, y, z, inset*16-h, i, k, h, 2, 2, Tessellator.instance, rb, b2, 0);
+						ReikaRenderHelper.renderBlockSubCube(x, y, z, inset*16-h, i, k, h, 2, 2, rb, b2, 0);
 						break;
 					case EAST:
-						ReikaRenderHelper.renderBlockSubCube(x, y, z, 16-inset*16, i, k, h, 2, 2, Tessellator.instance, rb, b2, 0);
+						ReikaRenderHelper.renderBlockSubCube(x, y, z, 16-inset*16, i, k, h, 2, 2, rb, b2, 0);
 						break;
 					case NORTH:
-						ReikaRenderHelper.renderBlockSubCube(x, y, z, k, i, inset*16-h, 2, 2, h, Tessellator.instance, rb, b2, 0);
+						ReikaRenderHelper.renderBlockSubCube(x, y, z, k, i, inset*16-h, 2, 2, h, rb, b2, 0);
 						break;
 					case SOUTH:
-						ReikaRenderHelper.renderBlockSubCube(x, y, z, k, i, 16-inset*16, 2, 2, h, Tessellator.instance, rb, b2, 0);
+						ReikaRenderHelper.renderBlockSubCube(x, y, z, k, i, 16-inset*16, 2, 2, h, rb, b2, 0);
 						break;
 				}
 			}

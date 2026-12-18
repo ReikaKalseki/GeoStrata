@@ -200,7 +200,7 @@ public class DecoGenRenderer extends ISBRH {
 						double h = (float)ReikaRandomHelper.getRandomBetween(7D, 24D, renderRand);
 						double dy = 16-h;
 						while (w >= 1) {
-							ReikaRenderHelper.renderBlockSubCube(x, y, z, 8-w+dx, dy, 8-w+dz, w*2, h, w*2, v5, rb, Blocks.packed_ice, 1);
+							ReikaRenderHelper.renderBlockSubCube(x, y, z, 8-w+dx, dy, 8-w+dz, w*2, h, w*2, rb, Blocks.packed_ice, 1);
 							w -= ReikaRandomHelper.getRandomBetween(0.5D, 1.25D, renderRand);
 							h *= ReikaRandomHelper.getRandomBetween(0.75, 1, renderRand);
 							dy -= h;
